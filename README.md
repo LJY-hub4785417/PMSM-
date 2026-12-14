@@ -1,4 +1,8 @@
----
+# PMSM 控制仿真与算法实验库 / PMSM Control Simulation Lab
+
+基于 MATLAB/Simulink 的 PMSM 控制模型与仿真验证。
+
+MATLAB/Simulink models and simulation studies for PMSM control.
 
 ## 主要内容 / Main topics
 
